@@ -30,6 +30,17 @@ Note that manuscripts that do not follow these requirements will be rejected wit
 Authors are fully responsible for the entire content of their submission. We reserve the right to desk-reject any submission that violates standards of academic integrity, including plagiarism, undisclosed or otherwise improper use of AI tools, fabricated or hallucinated references, prompt injection, etc.
 Our expectations follow the <a href="https://link.springer.com/brands/springer/journal-policies">Springer journal policies</a>.
 
+<h4>Preprint</h4>
+
+Posting preprints on arXiv while submitting to SSVM is allowed, under the following conditions:
+
+<ul>
+<li>The version submitted to SSVM must remain anonymous and must not refer to the authors' own preprint.</li>
+<li>Authors should refrain from actively promoting the paper during the review period, e.g. on social media.</li>
+</ul>
+SSVM Reviewers are asked not to actively search for the authors' identity. 
+A preprint alone does not count as a violation of anonymity.
+
 <h4>Microsoft's Conference Management Toolkit</h4>
 
 The Microsoft CMT service was used for managing the peer-reviewing process for this conference.
