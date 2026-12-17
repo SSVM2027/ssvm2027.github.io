@@ -13,7 +13,7 @@ Submissions are accepted in electronic form as single PDF file via the CMT websi
 
 <a class="submit-button" href="https://cmt3.research.microsoft.com/SSVM2027/Submission/Index">Submit @ CMT</a>
 
-Please make sure to create an account early in order to avoid any submission issues close to the deadline (20<sup>th</sup> of December 2026, 23:59 CET).
+Please make sure to create an account early in order to avoid any submission issues close to the deadline (14<sup>th</sup> of January 2027, 23:59 CET).
 
 <h4>Requirements</h4>
 

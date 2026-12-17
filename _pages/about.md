@@ -27,7 +27,8 @@ latest_posts:
 ---
 
 <p>
-⏰ <u>Paper submission deadline: 20<sup>th</sup> of December 2026</u>
+🚨🚨🚨 <u>Paper submission deadline extended to 14<sup>th</sup> of January 2027</u>
+🚨🚨🚨
 </p>
 
 <p>
